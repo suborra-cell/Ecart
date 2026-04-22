@@ -77,7 +77,6 @@ namespace ConsoleApp1;
                         break;
 
                     case 7:
-                        return;
                         break;
 
                 }
