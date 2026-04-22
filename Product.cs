@@ -1,5 +1,8 @@
 ﻿using System;
 
+// <summary>
+// Represents a product with an ID, name, and price.
+// </summary>
 public class Product
 {
 
