@@ -1,6 +1,9 @@
 ﻿using System;
+using ShoppingCart.Interfaces;
 
-class CreaditCard : IPayment
+namespace ShoppingCart.Implementation;
+
+class CreditCard : IPayment
 {
     public void Pay(double amount)
     {

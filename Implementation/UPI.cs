@@ -1,4 +1,7 @@
 ﻿using System;
+using ShoppingCart.Interfaces;
+
+namespace ShoppingCart.Implementation;
 
 class UPI : IPayment
 {

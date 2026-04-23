@@ -1,5 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
+using ShoppingCart.Model;
+
+namespace ShoppingCart.Implementation;
 
 // <summary>
 // Represents a shopping cart that can hold products, calculate total price, and manage items.

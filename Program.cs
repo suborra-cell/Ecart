@@ -1,7 +1,10 @@
 ﻿using System;
 using System.Collections.Generic;
+using ShoppingCart.Model;
+using ShoppingCart.Implementation;
+using ShoppingCart.Interfaces;  
 
-namespace ConsoleApp1;
+namespace ShoppingCart;
 
 // <summary>
 // Represents the main program that simulates a simple shopping cart application.
@@ -78,7 +81,7 @@ class Program
 
                         IPayment payment;
                         if (payChoice == 1)
-                            payment = new CreaditCard();
+                            payment = new CreditCard();
                         else
                             payment = new UPI();
 

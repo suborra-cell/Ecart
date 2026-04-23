@@ -1,5 +1,7 @@
 ﻿using System;
 
+namespace ShoppingCart.Model;
+
 // <summary>
 // Represents a product with an ID, name, and price.
 // </summary>
